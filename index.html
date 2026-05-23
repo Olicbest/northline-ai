@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Northline AI | Predictive Analytics for Revenue Teams</title>
+    <meta
+      name="description"
+      content="Northline AI is a premium marketing site concept for an AI analytics product built with a Next.js, TypeScript, and analytics-led positioning."
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <canvas id="signalCanvas" aria-hidden="true"></canvas>
+
+    <header class="site-header" aria-label="Primary navigation">
+      <a class="brand" href="#home" aria-label="Northline AI home">
+        <span>NL</span>
+        <strong>Northline AI</strong>
+      </a>
+      <nav aria-label="Main menu">
+        <a href="#platform">Platform</a>
+        <a href="#insights">Insights</a>
+        <a href="#security">Security</a>
+        <a href="#pricing">Pricing</a>
+      </nav>
+      <a class="header-action" href="#demo">Book demo</a>
+    </header>
+
+    <main id="home">
+      <section class="hero">
+        <div class="hero-copy reveal">
+          <p class="eyebrow">Next.js / TypeScript / Analytics</p>
+          <h1>Revenue intelligence that sees the next move.</h1>
+          <p>
+            Northline AI turns pipeline, product, and customer data into live
+            forecasts your revenue team can trust. Spot risk, prioritize
+            accounts, and act before the quarter slips.
+          </p>
+          <div class="hero-actions">
+            <a class="button primary" href="#demo">Start forecasting</a>
+            <a class="button secondary" href="#platform">Explore platform</a>
+          </div>
+        </div>
+
+        <div class="dashboard reveal" aria-label="Northline AI product dashboard preview">
+          <div class="dashboard-bar">
+            <span></span>
+            <span></span>
+            <span></span>
+            <small>northline.ai/forecast</small>
+          </div>
+          <div class="dashboard-grid">
+            <article class="metric-card wide">
+              <span>Predicted ARR</span>
+              <strong>$12.8M</strong>
+              <small>+18.4% confidence trend</small>
+            </article>
+            <article class="metric-card">
+              <span>Risk alerts</span>
+              <strong>27</strong>
+              <small>9 urgent</small>
+            </article>
+            <article class="chart-card">
+              <div class="chart-line"></div>
+              <div class="chart-bars">
+                <span style="--h: 38%"></span>
+                <span style="--h: 62%"></span>
+                <span style="--h: 44%"></span>
+                <span style="--h: 78%"></span>
+                <span style="--h: 58%"></span>
+                <span style="--h: 86%"></span>
+              </div>
+            </article>
+            <article class="signal-card">
+              <span>AI signal</span>
+              <strong>Expansion likely</strong>
+              <p>Enterprise accounts with rising usage and unresolved buying intent.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="logo-strip" aria-label="Customer categories">
+        <span>Fintech</span>
+        <span>SaaS</span>
+        <span>Healthcare</span>
+        <span>Commerce</span>
+        <span>Enterprise AI</span>
+        <span>RevOps</span>
+      </section>
+
+      <section class="section-shell split" id="platform">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Platform</p>
+          <h2>One command center for every revenue signal.</h2>
+        </div>
+        <div class="feature-grid">
+          <article class="feature-card reveal">
+            <span>01</span>
+            <h3>Predictive Forecasts</h3>
+            <p>Blend CRM, product, and support signals into probability-weighted revenue forecasts.</p>
+          </article>
+          <article class="feature-card reveal">
+            <span>02</span>
+            <h3>Account Scoring</h3>
+            <p>Rank accounts by urgency, expansion potential, churn risk, and buying intent.</p>
+          </article>
+          <article class="feature-card reveal">
+            <span>03</span>
+            <h3>Executive Reporting</h3>
+            <p>Turn messy operational data into board-ready dashboards and weekly briefings.</p>
+          </article>
+          <article class="feature-card reveal">
+            <span>04</span>
+            <h3>Workflow Triggers</h3>
+            <p>Push alerts to sales, success, and leadership when the model detects a shift.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section-shell insight-section" id="insights">
+        <div class="insight-visual reveal">
+          <div class="orbit" aria-hidden="true">
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+          <div class="insight-panel">
+            <p>Model confidence</p>
+            <strong>94%</strong>
+            <small>Live pipeline accuracy</small>
+          </div>
+        </div>
+        <div class="section-heading reveal">
+          <p class="eyebrow">Insights</p>
+          <h2>From dashboard noise to next best action.</h2>
+          <p>
+            Northline AI explains why a forecast changed, which segment moved,
+            and who should act next. Every insight includes the supporting
+            signal, so your team knows what to do with it.
+          </p>
+        </div>
+      </section>
+
+      <section class="section-shell security-section" id="security">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Security</p>
+          <h2>Built for teams that cannot guess with customer data.</h2>
+        </div>
+        <div class="security-grid">
+          <article class="security-card reveal">
+            <h3>Role-based access</h3>
+            <p>Keep account intelligence, forecast detail, and executive metrics scoped to the right people.</p>
+          </article>
+          <article class="security-card reveal">
+            <h3>Audit-ready events</h3>
+            <p>Track model updates, user actions, and connected-system syncs with clean event logs.</p>
+          </article>
+          <article class="security-card reveal">
+            <h3>Warehouse friendly</h3>
+            <p>Connect data warehouses, CRM systems, and BI workflows without trapping data in a black box.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section-shell pricing-section" id="pricing">
+        <div class="pricing-card reveal">
+          <p class="eyebrow">Growth plan</p>
+          <h2>Forecast every week with confidence.</h2>
+          <p>
+            A premium SaaS marketing section designed for conversion: one clear
+            promise, outcome-led proof, and a direct demo path.
+          </p>
+          <ul>
+            <li>Unlimited forecast workspaces</li>
+            <li>CRM and warehouse integrations</li>
+            <li>AI account risk scoring</li>
+            <li>Executive analytics dashboard</li>
+          </ul>
+          <a class="button primary" href="#demo">Request pricing</a>
+        </div>
+      </section>
+
+      <section class="demo-section" id="demo">
+        <div class="demo-copy reveal">
+          <p class="eyebrow">Book demo</p>
+          <h2>Show your team what the next quarter is already telling you.</h2>
+          <a class="button primary" href="mailto:sales@northline.ai">sales@northline.ai</a>
+        </div>
+      </section>
+    </main>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
